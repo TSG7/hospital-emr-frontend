@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files & logs
+.env
+*.log
+.DS_Store
+
+# Zip files / Py scripts
+*.zip
+build_project.py
